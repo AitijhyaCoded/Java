@@ -6,9 +6,6 @@ class MaxArr {
     int[] arr;
     int val;
 
-    MaxArr() {
-    }
-
     MaxArr(int[] arr) {
         this.arr = arr;
     }
@@ -30,15 +27,13 @@ class MaxArr {
 
 class SearchArr extends MaxArr {
 
-    int y;
-
-    SearchArr(int y) {
-        this.y = y;
+    SearchArr(int val) {
+        super(val);
     }
 
     boolean srch(int[] arr1) {
         for (int x : arr1) {
-            if (x == y) {
+            if (x == val) {
                 return true;
             }
         }
