@@ -1,3 +1,4 @@
+import java.awt.FlowLayout;
 import java.awt.event.*;
 import java.util.Date;
 import javax.swing.*;
@@ -9,15 +10,13 @@ class SwingGUI implements ActionListener {
         JFrame frame = new JFrame("Date Time Display");
         frame.setSize(350, 150);
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-        frame.setLayout(null); // using absolute layout for simplicity
+        frame.setLayout(new FlowLayout()); // using absolute layout for simplicity
 
         // Create label
         label = new JLabel("Click the button to show date & time");
-        label.setBounds(30, 20, 300, 20);
 
         // Create button
         JButton button = new JButton("Show Date & Time");
-        button.setBounds(90, 60, 160, 30);
 
         // Add action listener
         button.addActionListener(this);
@@ -31,9 +30,9 @@ class SwingGUI implements ActionListener {
     }
 
     public void actionPerformed(ActionEvent e) {
-            Date d = new Date();
-            label.setText("Current: " + d.toString());
-        }
+        Date d = new Date();
+        label.setText("Current: " + d.toString());
+    }
 }
 
 public class SwingMain {
